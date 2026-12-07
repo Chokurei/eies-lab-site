@@ -5,7 +5,7 @@ author_notes: ['', 'Corresponding author']
 author_notes_zh:
   - ''
   - 通讯作者
-date: '2026-12-08'
+date: '2026-12-06'
 publication_types: ['article-journal']
 publication: {name: 'IJCAI 2027 (Submitted)'}
 featured: true
