@@ -5,7 +5,7 @@ author_notes: ['', 'Corresponding author', 'Corresponding author', '', '', '', '
 date: '2026-12-01'
 publication_types: ['article-journal']
 publication: {name: 'Scientific Data (Under Review)'}
-featured: false
+featured: true
 member_only: true
 summary: Unites the first global 10-minute meteorological station benchmark with a pole-free spherical generative engine that recovers rapid solar and wind dynamics worldwide while strictly obeying clear-sky physics.
 summary_zh: 首次构建全球 10 分钟实测气象基准，并提出无极点球面物理引导生成引擎 SphereClimate-10，在严格遵循昼夜晴空物理规律的前提下，将逐小时气象精准还原为面向新能源电网的全球 10 分钟高频动态。
@@ -25,13 +25,21 @@ links:
     url: https://github.com/YonganZhang/SphereClimate-10
   - type: video
     label: 1080p Explainer Video
-    url: https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic-1080p.mp4
+    url: https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4
 image:
   caption: 'Overview of GlobalMet-10-Obs, the SphereClimate-10 spherical generative engine, and GlobalMet-10-Rec.'
   caption_zh: GlobalMet-10-Obs 全球台站基准、SphereClimate-10 球面物理生成引擎与 GlobalMet-10-Rec 全球重建总览。
+body_zh: |
+  **逐小时气象掩盖了极端爬坡，我们将全球视角推进至 10 分钟尺度。**
+  SphereClimate-10 首次整编覆盖全球 477 个地面与海洋台站、7 大国际观测网的原生 10 分钟气象实测基准（GlobalMet-10-Obs），并提出无极点二十面体球面物理引导生成引擎（SphereClimate-10），将逐小时气象预报精准还原为面向新能源电网的全球 10 分钟高频动态（GlobalMet-10-Rec），在严格遵循昼夜晴空物理规律的前提下保证夜间太阳辐射零泄漏。
+
+  - **独立交互式官网与全球误差地图**：[yonganzhang.github.io/SphereClimate-10](https://yonganzhang.github.io/SphereClimate-10/#global-map)
+  - **开源代码与可复现计算胶囊**：[github.com/YonganZhang/SphereClimate-10](https://github.com/YonganZhang/SphereClimate-10)
+  - **1080p 科研逻辑解说视频（英音双语字幕）**：[观看 / 下载 MP4](https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4)
 ---
 
 <style>
+.mp-detail-figure{display:none !important}
 .sc10-wrap{--sc10-bg:#ffffff;--sc10-surface:#f8fafc;--sc10-hero-end:#f0f9ff;--sc10-border:#e2e8f0;--sc10-border-strong:#cbd5e1;--sc10-ink:#0f172a;--sc10-lead:#334155;--sc10-muted:#64748b;--sc10-accent:#0284c7;--sc10-accent-bg:#e0f2fe;--sc10-teal:#0d9488;--sc10-teal-bg:#ccfbf1;--sc10-btn-bg:#0f172a;--sc10-btn-fg:#ffffff;--sc10-radius:18px;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter","Segoe UI",Roboto,sans-serif;color:var(--sc10-ink);line-height:1.65;margin-top:1.5rem}
 .dark .sc10-wrap{--sc10-bg:#0f172a;--sc10-surface:#1e293b;--sc10-hero-end:#0c2d48;--sc10-border:#334155;--sc10-border-strong:#475569;--sc10-ink:#f8fafc;--sc10-lead:#cbd5e1;--sc10-muted:#94a3b8;--sc10-accent:#38bdf8;--sc10-accent-bg:#0c4a6e;--sc10-teal:#2dd4bf;--sc10-teal-bg:#134e4a;--sc10-btn-bg:#38bdf8;--sc10-btn-fg:#0f172a}
 @keyframes sc10FadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
@@ -96,12 +104,12 @@ h3.sc10-fig-title{font-size:1.05rem !important;font-weight:750 !important;letter
 <h2 id="sc10-video-heading" class="sc10-section-title"><span class="sc10-section-num">01</span>Watch the Story</h2>
 <div class="sc10-video-shell">
 <video controls playsinline preload="metadata" aria-labelledby="sc10-video-heading" poster="https://chokurei.github.io/eies-lab-site/publications/2026-sphereclimate10-global-10min/featured.png">
-<source src="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic-1080p.mp4" type="video/mp4">
-Your browser does not support embedded MP4 playback. <a class="sc10-link" href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic-1080p.mp4" target="_blank" rel="noopener noreferrer">Watch 1080p MP4</a>.
+<source src="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4" type="video/mp4">
+Your browser does not support embedded MP4 playback. <a class="sc10-link" href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4" target="_blank" rel="noopener noreferrer">Watch 1080p MP4</a>.
 </video>
 <div class="sc10-video-meta">
 <span>1080p research-logic walkthrough · English voiceover with bilingual subtitles.</span>
-<a class="sc10-link" href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic-1080p.mp4" target="_blank" rel="noopener noreferrer">Download MP4 &darr;</a>
+<a class="sc10-link" href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4" target="_blank" rel="noopener noreferrer">Download MP4 &darr;</a>
 </div>
 </div>
 <h2 class="sc10-section-title"><span class="sc10-section-num">02</span>How It Works</h2>
