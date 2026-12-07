@@ -32,8 +32,38 @@ image:
   caption_zh: GlobalMet-10-Obs 全球台站基准、SphereClimate-10 球面物理生成降尺度引擎与 GlobalMet-10-Rec 全球重建总览。
 ---
 
-Hourly global weather archives erase over 70% of the violent 10-minute solar cloud-edge drops and wind-gust ramps that destabilize modern renewable power grids. **GlobalMet-10** and **SphereClimate-10** close this global sub-hourly resolution gap through three open-science pillars:
+### Why Sub-Hourly Global Meteorology Matters
 
-1. **GlobalMet-10-Obs**: Harmonizes 93.24 million native 1-to-10-minute observations across 477 stations from 7 international networks with CF-1.8 compliance and five-bit non-destructive quality control.
-2. **SphereClimate-10**: Couples a pole-free icosahedral spherical graph network, climate-geographic semantic conditioning, an analytical clear-sky Brownian bridge, and a calibrated two-step Heun flow—ranking #1 across 58,320 blind global cells (`0.02050` NMAE) with strict `0.00 W/m²` nocturnal solar leakage.
-3. **Interactive Open-Science Ecosystem**: Explore real 9-model global error comparisons on our [Interactive Website](https://yonganzhang.github.io/SphereClimate-10/), run our [GitHub & Code Ocean Capsule](https://github.com/YonganZhang/SphereClimate-10), watch the [1080p Research-Logic Video](https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic-1080p.mp4), or cite the [Figshare Archival Deposit](https://doi.org/10.6084/m9.figshare.35232337).
+Modern renewable power grids are balanced on 5-to-15-minute settlement cycles, where passing cumulus clouds trigger **>300 W/m²** solar plunges and boundary-layer gusts sweep wind turbines across their cubic power curve. Yet global hourly weather archives (ERA5, MERRA-2, NOAA GFS) erase **over 70%** of these rapid 10-minute ramps.
+
+---
+
+### Core Scientific Breakthroughs
+
+1. **GlobalMet-10-Obs (477 Stations · 93.24M Native 10-Min Observations)** — Harmonizes seven international ground and marine networks into a CF-1.8 Open-Core archive with five-bit non-destructive quality control and WRMC-compliant BSRN DOI retrieval.
+2. **SphereClimate-10 (Pole-Free Spherical Generative Engine)** — Couples an icosahedral spherical graph backbone, frozen climate-topographic conditioning (`Bi-FiLM`), an analytical clear-sky Brownian bridge, and a calibrated two-step Heun flow, guaranteeing **0.00 W/m² nocturnal solar leakage** and ranking **#1 globally across 9 models** (`0.02050` macro-NMAE across 58,320 blind cells).
+3. **GlobalMet-10-Rec & Renewable Grid Impact** — Reconstructs global 1° × 1° 10-minute fields from public-domain NOAA GFS forecasts, mapping terrestrial solar PV and offshore wind ramping hotspots worldwide.
+
+---
+
+### Visual Highlights
+
+![Global Spatial Generalization](fig2_global_error.png)
+*Global blind generalization across 58,320 held-out 1° × 1° cells, cutting error by up to 34.4% over linear interpolation across extreme terrains.*
+
+![Global 10-Minute Solar PV and Wind Power Ramping](fig4_pv_wind.png)
+*Global 10-minute solar photovoltaic (land-masked) and wind power ramping geography derived from GlobalMet-10-Rec.*
+
+![Interactive Global Error Map](global_arena_preview.png)
+*Explore real 9-model global error rankings for any 1° × 1° location on Earth on our [Live Interactive Website](https://yonganzhang.github.io/SphereClimate-10/#global-map).*
+
+---
+
+### Open-Science Ecosystem
+
+| Resource | Description | Link |
+| :--- | :--- | :--- |
+| **Interactive Website** | Real 58,320-cell global error map, 10-min clear-sky sandbox, extreme-case comparison & 1080p video | [yonganzhang.github.io/SphereClimate-10](https://yonganzhang.github.io/SphereClimate-10/) |
+| **Code & Compute Capsule** | MIT-licensed codebase, frozen weights, and offline CPU-verified Code Ocean capsule | [github.com/YonganZhang/SphereClimate-10](https://github.com/YonganZhang/SphereClimate-10) |
+| **Static Archival Dataset** | Permanent reserved Figshare DOI (`GlobalMet-10-Obs`, `GlobalMet-10-Rec`, evaluation receipts) | [doi.org/10.6084/m9.figshare.35232337](https://doi.org/10.6084/m9.figshare.35232337) |
+| **1080p Explainer Video** | English voiceover with EN/ZH bilingual subtitles walking through the full research logic | [Watch / Download 1080p MP4](https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic-1080p.mp4) |
