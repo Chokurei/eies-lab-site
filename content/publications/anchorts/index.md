@@ -28,7 +28,7 @@ links:
     url: https://github.com/AI-research-for-industry/AnchorTS
   - type: video
     label: 1080p Research Film (14:34)
-    url: https://github.com/AI-research-for-industry/AnchorTS/releases/download/v1.0-anon/anchorts-ijcai2027-zh.mp4
+    url: https://ai-research-for-industry.github.io/AnchorTS/assets/anchorts-walkthrough.mp4
 image:
   caption: 'Overview of AnchorTS asymmetric modality decoupling and the drop-in AnchorFuse plug-in.'
   caption_zh: AnchorTS 非对称模态解耦框架与即插即用插件 AnchorFuse 总览。
@@ -106,12 +106,12 @@ image:
 <h2 id="ats-video-heading" class="ats-section-title">Research Walkthrough Film</h2>
 <div class="ats-video-shell">
 <video controls playsinline preload="none" aria-labelledby="ats-video-heading" poster="https://chokurei.github.io/eies-lab-site/publications/anchorts/video_poster.png">
-<source src="https://github.com/AI-research-for-industry/AnchorTS/releases/download/v1.0-anon/anchorts-ijcai2027-zh.mp4" type="video/mp4">
-Your browser does not support embedded MP4 playback. <a class="ats-link" href="https://github.com/AI-research-for-industry/AnchorTS/releases/download/v1.0-anon/anchorts-ijcai2027-zh.mp4" target="_blank" rel="noopener noreferrer">Watch 1080p MP4</a>.
+<source src="https://ai-research-for-industry.github.io/AnchorTS/assets/anchorts-walkthrough.mp4" type="video/mp4">
+Your browser does not support embedded MP4 playback. <a class="ats-link" href="https://ai-research-for-industry.github.io/AnchorTS/assets/anchorts-walkthrough.mp4" target="_blank" rel="noopener noreferrer">Watch 1080p MP4</a>.
 </video>
 <div class="ats-video-meta">
 <span>14-minute animated research story — from why symmetric fusion fails on calm days to live airport cold-front case studies.</span>
-<a class="ats-link" href="https://github.com/AI-research-for-industry/AnchorTS/releases/download/v1.0-anon/anchorts-ijcai2027-zh.mp4" target="_blank" rel="noopener noreferrer">Stream 1080p MP4</a>
+<a class="ats-link" href="https://ai-research-for-industry.github.io/AnchorTS/assets/anchorts-walkthrough.mp4" target="_blank" rel="noopener noreferrer">Stream 1080p MP4</a>
 </div>
 </div>
 <h2 class="ats-section-title">How Asymmetric Decoupling Works</h2>
