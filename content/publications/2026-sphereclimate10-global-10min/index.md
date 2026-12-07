@@ -5,8 +5,8 @@ author_notes: ['', 'Corresponding author', 'Corresponding author', '', '', '', '
 date: '2026-12-01'
 publication_types: ['article-journal']
 publication: {name: 'Scientific Data (Under Review)'}
-draft: true
 featured: false
+member_only: true
 summary: Unites the first global 10-minute meteorological station benchmark with a pole-free spherical generative engine that recovers rapid solar and wind dynamics worldwide while strictly obeying clear-sky physics.
 summary_zh: 首次构建全球 10 分钟实测气象基准，并提出无极点球面物理引导生成引擎 SphereClimate-10，在严格遵循昼夜晴空物理规律的前提下，将逐小时气象精准还原为面向新能源电网的全球 10 分钟高频动态。
 tags: [Sub-hourly meteorology, Renewable energy, Spherical GNN, Generative downscaling, Open benchmark]

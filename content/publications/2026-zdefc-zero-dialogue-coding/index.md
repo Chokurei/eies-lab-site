@@ -10,7 +10,7 @@ date: '2026-12-06'
 publication_types: ['article-journal']
 publication: {name: 'ACM TOSEM (Under Review)'}
 featured: true
-draft: true
+member_only: true
 summary: Eliminates drifting peer chat and serializing file locks in multi-agent software engineering by relocating coordination into the live repository syntax tree, compact contract digests, and test-guarded barriers.
 summary_zh: 提出零对话环境场协同架构 ZDEFC，摒弃易失真的智能体自然语言群聊与串行化写前文件锁，直接以共享代码库实时语法树、有界接口摘要与对称测试屏障驱动多智能体无冲突并发编程。
 tags: [Multi-agent systems, Software engineering, Zero-dialogue coordination, Stigmergy, LLM coding agents]

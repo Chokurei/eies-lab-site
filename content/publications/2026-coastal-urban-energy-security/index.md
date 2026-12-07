@@ -15,6 +15,7 @@ publication:
   name: 'Applied Energy (Under Review)'
   name_zh: 'Applied Energy（审稿中）'
 featured: true
+member_only: true
 url_code: 'https://github.com/YonganZhang/Coastal-Urban-Energy-Security'
 url_project: 'https://yonganzhang.github.io/Coastal-Urban-Energy-Security/'
 summary: Reveals how three-dimensional urban morphology and street transport accessibility govern storm blackout cascades and multi-week grid recovery across coastal megacities through a physics-conserving coupled urban–energy–transport framework.
@@ -179,7 +180,6 @@ body_zh: |-
   </div>
   </div>
   </div>
-draft: true
 ---
 
 <style>

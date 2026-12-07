@@ -1,7 +1,7 @@
 {{/* Publications index: year-grouped rows with type filter and search (DESIGN.md list style). */}}
 {{ define "main" }}
 {{ $zh := eq site.Language.Lang "zh" }}
-{{ $papers := .Pages.ByDate.Reverse }}
+{{ $papers := where .Pages.ByDate.Reverse "Params.member_only" "ne" true }}
 {{ $types := slice }}
 {{ range $papers }}{{ $t := index (.Params.publication_types | default (slice "article-journal")) 0 }}{{ if not (in $types $t) }}{{ $types = $types | append $t }}{{ end }}{{ end }}
 <div class="pl-shell">

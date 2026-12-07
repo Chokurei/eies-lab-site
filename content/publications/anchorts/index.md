@@ -8,8 +8,8 @@ author_notes_zh:
 date: '2026-12-06'
 publication_types: ['article-journal']
 publication: {name: 'IJCAI 2027 (Submitted)'}
-draft: true
 featured: false
+member_only: true
 summary: Asymmetric Modality Decoupling separates steady numeric rhythms from rare exogenous text shocks—keeping routine forecasts anchored to sensor physics while responding cleanly to real turning points and shutting out noisy or mismatched bulletins.
 summary_zh: 提出非对称时序解耦框架 AnchorTS，把常态数值节律与突发事件文本分开建模——平时稳守传感器基本盘，变天时精准响应预警，遇到噪声或错配公报则自动关门拦截。
 tags: [Multimodal Time-Series, Asymmetric Decoupling, Aviation Weather, Open Benchmark, Plug-in Fusion]
