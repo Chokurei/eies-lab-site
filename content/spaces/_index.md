@@ -1,8 +1,9 @@
 ---
 title: Spaces
 type: landing
-# One block (layouts/_partials/hbx/blocks/spaces/): title, then the validation pathway.
+# One block (layouts/_partials/hbx/blocks/spaces/): title, the validation pathway, then what we have built.
 # Keep in sync with _index.zh.md. Pathway status: active | emerging | planning.
+# built.items[].stages: pathway step numbers (1-4) the system belongs to; video/poster: paths under assets/.
 sections:
   - block: spaces
     id: spaces
@@ -27,4 +28,23 @@ sections:
             image: spaces/stage-4.jpg
             status: planning
             description: Deployment in real buildings and energy sites, where physical feedback closes the loop and tests reliability.
+      built:
+        title: Built in the Lab
+        lead: Systems, platforms and demos we design and build ourselves, each tied to a stage of the pathway above.
+        items:
+          - name: SUNPRINT
+            kind: Platform
+            stages: [1]
+            tagline: Every roof. Every facade. Every field, lake & mountain.
+            description: One spatial-intelligence stack that turns sunlight into actionable energy intelligence — from 2.5D city footprints and real-scene 3D to parametric PV BIM, generative block design and utility-scale arrays in mountains, farms and waters.
+            video: media/spaces/sunprint-loop.mp4
+            poster: media/spaces/sunprint-poster.jpg
+            metrics:
+              - value: 158×
+                label: faster than ray casting, 2.85% error
+              - value: 313k
+                label: Hong Kong buildings, live across 277 cities
+              - value: +50%
+                label: solar yield per m² in the best block layout
+            layers: [City-scale solar, Shadows & forecast, Parametric PV BIM, Generative blocks, "Land, agri & water"]
 ---

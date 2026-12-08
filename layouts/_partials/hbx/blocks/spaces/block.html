@@ -1,7 +1,10 @@
 {{/* Spaces page (content/spaces/_index*.md): intro with the lab's sensing and actuation interfaces, the validation
-     pathway as four stages on a progress rail.
+     pathway as four stages on a progress rail, then the systems built in the lab.
      content: eyebrow, title, lead?, interfaces? [{name, icon}],
-              pathway {eyebrow?, title?, items [{name, description, image (under assets/media/), status: active | emerging | planning}]} */}}
+              pathway {eyebrow?, title?, items [{name, description, image (under assets/media/), status: active | emerging | planning}]},
+              built {title, lead?, items [{name, kind, stages [pathway step numbers], tagline?, description, video? (assets/, muted H.264 loop),
+                     poster (assets/), metrics [{value, label}], layers [names]}]}
+     The loop video starts when it scrolls into view; reduced motion / data-saver keep the poster. JS: assets/js/spaces-loop.js */}}
 {{ $c := .wcBlock.content }}
 {{ $page := .wcPage }}
 {{ $zh := eq site.Language.Lang "zh" }}
@@ -43,5 +46,48 @@
       {{ end }}
     </ol>
   </section>
+  {{ end }}
+
+  {{ with $c.built }}{{ $steps := $c.pathway.items | default slice }}
+  <section class="sp-built" aria-labelledby="sp-built-h">
+    <div class="sp-head">
+      <div>
+        <h2 id="sp-built-h">{{ .title }}</h2>
+        {{ with .lead }}<p class="sp-built-lead">{{ . | markdownify }}</p>{{ end }}
+      </div>
+    </div>
+    {{ range .items }}
+    <article class="sp-sys">
+      <figure class="sp-sys-media">
+        {{ with .poster }}{{ with resources.Get . }}{{ $img := .Resize "960x webp q80" }}
+        <img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="" loading="lazy">
+        {{ end }}{{ end }}
+        {{ with .video }}{{ with resources.Get . }}
+        <video muted playsinline loop preload="none" tabindex="-1" aria-hidden="true" data-sp-loop data-src="{{ .RelPermalink }}"></video>
+        {{ end }}{{ end }}
+      </figure>
+      <div class="sp-sys-body">
+        <p class="sp-step-meta">
+          {{ with .kind }}<span class="sp-status sp-sys-kind">{{ . }}</span>{{ end }}
+          {{ range $n := .stages }}{{ with index $steps (sub $n 1) }}
+          <span class="sp-sys-stage"><span class="sp-node is-{{ .status | default "planning" }}" aria-hidden="true"></span>{{ printf "%02d" $n }} {{ .name }}</span>
+          {{ end }}{{ end }}
+        </p>
+        <h3>{{ .name }}</h3>
+        {{ with .tagline }}<p class="sp-sys-tag">{{ . }}</p>{{ end }}
+        <p class="sp-step-desc">{{ .description }}</p>
+        {{ with .metrics }}
+        <dl class="sp-sys-metrics">
+          {{ range . }}<div><dt>{{ .value }}</dt><dd>{{ .label }}</dd></div>{{ end }}
+        </dl>
+        {{ end }}
+        {{ with .layers }}<ol class="sp-sys-layers">{{ range $i, $l := . }}<li><span>L{{ add $i 1 }}</span>{{ $l }}</li>{{ end }}</ol>{{ end }}
+      </div>
+    </article>
+    {{ end }}
+  </section>
+  {{ with resources.Get "js/spaces-loop.js" }}{{ $js := . | minify | fingerprint }}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+  {{ end }}
   {{ end }}
 </div>
