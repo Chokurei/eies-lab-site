@@ -73,6 +73,18 @@ education:
     start: 2017-09-01
     end: 2021-06-30
 awards:
+  - title: Grand Prize (Special Prize), 2026 "Challenge Cup" China Youth Science & Technology Innovation "Open Bidding" Competition
+    title_zh: 2026 年度挑战杯中国青年科技创新“揭榜挂帅”擂台赛特等奖
+    awarder: Central Committee of the Communist Youth League et al.
+    awarder_zh: 共青团中央等
+    date: 2026-11-01
+    sample: false
+  - title: First Prize, 5th CNPC Technical Skills Competition — Artificial Intelligence (Kunlun Large Model)
+    title_zh: 中国石油第五届技术技能大赛人工智能（昆仑大模型）竞赛一等奖
+    awarder: China National Petroleum Corporation (CNPC)
+    awarder_zh: 中国石油天然气集团有限公司
+    date: 2026-10-01
+    sample: false
   - title: National Scholarship for Postgraduate Students
     title_zh: 研究生国家奖学金
     awarder: Ministry of Education of China
@@ -92,3 +104,28 @@ awards:
     title_zh: 全国大学生数学建模竞赛全国二等奖
     date: 2019-11-01
     sample: false
+skills:
+  - name: AI & Agentic Systems
+    name_zh: 人工智能与智能体系统
+    sample: false
+    items:
+      - name: LLM Multi-Agent Systems & Harness Engineering
+        name_zh: 大模型多智能体协同与框架工程
+      - name: Foundation Models & Multimodal Time-Series Forecasting
+        name_zh: 基础大模型与多模态时序预测
+      - name: Physics-Informed Deep Learning & Neural Operators
+        name_zh: 物理信息深度学习与神经算子
+      - name: PyTorch, CUDA & Distributed GPU Training
+        name_zh: PyTorch、CUDA 与分布式算力训练
+  - name: Energy Systems & Climate Resilience
+    name_zh: 能源系统与气候韧性建模
+    sample: false
+    items:
+      - name: Renewable Energy Potential (Solar PV, Floating PV, Wind)
+        name_zh: 可再生能源潜力评估（光伏、水上光伏、风电）
+      - name: Urban Energy Resilience & Compound Climate Extremes
+        name_zh: 城市能源韧性与复合气候极端事件
+      - name: High-Resolution Meteorology & Downscaling (ERA5 / Global 10-min)
+        name_zh: 高分辨率气象建模与降尺度（全球 10 分钟级）
+      - name: Geospatial AI, GIS & Remote Sensing
+        name_zh: 地理空间智能、GIS 与遥感分析
