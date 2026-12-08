@@ -948,6 +948,8 @@ a.mp-talk:hover .mp-talk-arrow { background: var(--u-black); color: var(--u-whit
 .sp-built-lead { max-width: 44rem; margin: .75rem 0 0; color: var(--u-body) !important; font-size: 1.0625rem; line-height: 1.6; }
 .sp-sys { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 2.5rem; align-items: center; }
 .sp-sys + .sp-sys { margin-top: 4rem; }
+.sp-sys:nth-of-type(even) { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+.sp-sys:nth-of-type(even) .sp-sys-media { order: 2; }
 .sp-sys-media { position: relative; margin: 0; overflow: hidden; aspect-ratio: 2 / 1; border-radius: 12px; background: #f4f1ea; box-shadow: var(--u-shadow); }
 .sp-sys-media img, .sp-sys-media video { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
 .sp-sys-media video { opacity: 0; transition: opacity .6s ease; }
@@ -986,7 +988,8 @@ a.mp-talk:hover .mp-talk-arrow { background: var(--u-black); color: var(--u-whit
   .sp-ifaces { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .sp-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem 1.5rem; }
   .sp-step:nth-child(2n) .sp-rail::before { display: none; }
-  .sp-sys { grid-template-columns: 1fr; gap: 1.75rem; }
+  .sp-sys, .sp-sys:nth-of-type(even) { grid-template-columns: 1fr; gap: 1.75rem; }
+  .sp-sys:nth-of-type(even) .sp-sys-media { order: 0; }
 }
 @media (max-width: 639px) {
   #spaces.hbb-section { padding: 2.5rem 0 4rem !important; }

@@ -46,4 +46,20 @@ sections:
               - value: +50%
                 label: 最优街区方案的单位面积光伏产电
             layers: [城市尺度光伏, 实景三维与功率预测, 参数化光伏 BIM, 生成式街区, 山地、农光与水面]
+          - name: IPT4U
+            kind: 平台
+            stages: [1]
+            tagline: 一个平台，覆盖每一个议题。
+            description: 一个三维平台，把城市里分散的数据与模型汇到一起，服务于极端天气下的城市韧性：城市数据中心把每一栋建筑放进三维地图，专题分析把一场灾害从数据、分析一路做到一键报告，开放接口让你按统一标准接入自己的数据与模型。
+            video: media/spaces/ipt4u-loop.mp4
+            poster: media/spaces/ipt4u-poster.jpg
+            metrics:
+              - value: 34.1 万
+                label: 栋香港建筑，每一栋都在三维地图里
+              - value: "6"
+                label: 类城市数据，从地形到台风，统一到 1 公里网格
+              - value: 一键
+                label: 从选定的灾害事件直接生成可下载的报告
+            layer_prefix: ""
+            layers: [城市数据中心, 专题分析, 开放接口]
 ---
