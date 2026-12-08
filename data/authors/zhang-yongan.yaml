@@ -129,3 +129,48 @@ skills:
         name_zh: 高分辨率气象建模与降尺度（全球 10 分钟级）
       - name: Geospatial AI, GIS & Remote Sensing
         name_zh: 地理空间智能、GIS 与遥感分析
+projects:
+  - id: 2026-zeus-simulation-platform
+    title: ZEUS Urban Energy & Disaster Simulation Platform
+    title_zh: ZEUS 城市能源与灾害仿真平台构建
+    date: 2026-06-01
+    tag: Platform
+    tag_zh: 仿真平台
+    summary: Full-stack urban energy and disaster simulation platform integrating multi-agent decision workflows, real-time monitoring, and coupled grid-transport-climate stress testing.
+    summary_zh: 面向城市能源系统与极端灾害的全栈仿真平台，融合多智能体决策流、实时态势监控与电网—交通—气候耦合压力测试。
+    tags:
+      - Platform
+      - Multi-Agent Systems
+      - Urban Energy
+    tags_zh:
+      - 仿真平台
+      - 多智能体系统
+      - 城市能源
+    sample: false
+    draft: false
+    body: |+
+      ## Overview
+
+      ZEUS is an integrated urban energy and disaster simulation platform built to model coupled electricity, mobility, and extreme-weather dynamics at metropolitan scale, supporting both scenario stress testing and agentic decision-making.
+  - id: 2025-urban-energy-resilience
+    title: Urban Energy Resilience under Compound Climate Extremes
+    title_zh: 复合气候极端事件下的城市能源韧性研究
+    date: 2025-10-01
+    tag: Research
+    tag_zh: 科研项目
+    summary: Cross-city evaluation of how urban morphology, transport accessibility, and distributed energy assets govern metropolitan energy security under typhoons, heatwaves, and compound hazards.
+    summary_zh: 面向全球沿海大都市，系统研究城市形态、交通可达性与分布式能源资产在台风、热浪及复合极端气候冲击下对城市能源安全的调控机理。
+    tags:
+      - Urban Resilience
+      - Climate Extremes
+      - Energy Security
+    tags_zh:
+      - 城市韧性
+      - 极端气候
+      - 能源安全
+    sample: false
+    draft: false
+    body: |+
+      ## Overview
+
+      This project investigates global urban infrastructure resilience deficits and coupled transport-energy vulnerability across major metropolitan regions (including London and Hong Kong) under compound climate extremes.
