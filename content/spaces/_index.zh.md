@@ -54,10 +54,10 @@ sections:
             video: media/spaces/ipt4u-loop.mp4
             poster: media/spaces/ipt4u-poster.jpg
             metrics:
-              - value: 34.1 万
-                label: 栋香港建筑，每一栋都在三维地图里
+              - value: "247"
+                label: 处关键设施已上图，其中 44 家医院
               - value: "6"
-                label: 类城市数据，从地形到台风，统一到 1 公里网格
+                label: 个城市图层，从地形到台风，统一到 1 公里网格
               - value: 一键
                 label: 从选定的灾害事件直接生成可下载的报告
             layer_prefix: ""

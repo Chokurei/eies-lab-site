@@ -55,10 +55,10 @@ sections:
             video: media/spaces/ipt4u-loop.mp4
             poster: media/spaces/ipt4u-poster.jpg
             metrics:
-              - value: 341k
-                label: Hong Kong buildings, every one in 3D
+              - value: "247"
+                label: critical facilities mapped, including 44 hospitals
               - value: "6"
-                label: data groups, from terrain to typhoons, on one 1 km grid
+                label: city layers, from terrain to typhoons, on one 1 km grid
               - value: 1 click
                 label: from a chosen event to a downloadable report
             layer_prefix: ""
