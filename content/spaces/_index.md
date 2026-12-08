@@ -30,7 +30,7 @@ sections:
             description: Deployment in real buildings and energy sites, where physical feedback closes the loop and tests reliability.
       built:
         title: Built in the Lab
-        lead: Systems, platforms and demos we design and build ourselves, each tied to a stage of the pathway above.
+        lead: Systems, platforms and demos we design and build ourselves.
         items:
           - name: SUNPRINT
             kind: Platform
@@ -40,7 +40,7 @@ sections:
             video: media/spaces/sunprint-loop.mp4
             poster: media/spaces/sunprint-poster.jpg
             metrics:
-              - value: 158×
+              - value: 100×
                 label: faster than ray casting, 2.85% error
               - value: 313k
                 label: Hong Kong buildings, live across 277 cities

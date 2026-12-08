@@ -29,7 +29,7 @@ sections:
             description: 部署到真实建筑与能源场地，以物理反馈闭合回路，检验可靠性。
       built:
         title: 实验室自研系统
-        lead: 我们自己设计并搭建的系统、平台与演示，每一个都对应上方验证路径中的阶段。
+        lead: 我们自己设计并搭建的系统、平台与演示。
         items:
           - name: SUNPRINT
             kind: 平台
@@ -39,7 +39,7 @@ sections:
             video: media/spaces/sunprint-loop.mp4
             poster: media/spaces/sunprint-poster.jpg
             metrics:
-              - value: 158×
+              - value: 100×
                 label: 比光线追踪快，误差 2.85%
               - value: 31.3 万
                 label: 栋香港建筑，已覆盖全球 277 城
