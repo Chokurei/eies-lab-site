@@ -1,0 +1,153 @@
+# Lab news, newest first. Fields: month (YYYY-MM), type (paper | talk | award | visit), en, zh, optional paper (publication slug).
+- month: '2026-12'
+  type: paper
+  en: "<strong>Solar Energy</strong> accepted our paper on improving photovoltaic segmentation with CLIP guidance when labels are limited."
+  zh: "关于在标注有限时利用 CLIP 引导提升光伏分割效果的论文获<strong>《Solar Energy》</strong>接收。"
+- month: '2026-12'
+  type: talk
+  en: "Zhiling Guo chaired a session and gave an invited talk on AI for Energy at <strong>CUE 2026</strong> in Shenzhen."
+  zh: "郭直灵在深圳 <strong>CUE 2026</strong> 担任分会主席，并围绕人工智能在能源领域的应用作邀请报告。"
+- month: '2026-12'
+  type: talk
+  en: "Zhiling Guo chaired a session and gave an invited talk on climate-resilient urban infrastructure systems at <strong>ACES 2026</strong> in Nanjing."
+  zh: "郭直灵在南京 <strong>ACES 2026</strong> 担任分会主席，并就气候韧性城市基础设施系统作邀请报告。"
+- month: '2026-11'
+  type: paper
+  en: "<strong>Applied Energy</strong> accepted our study using satellite observations to assess global photovoltaic surface temperatures and the costs of thermal stress."
+  zh: "利用卫星观测评估全球光伏表面温度及热应力损失的研究获<strong>《Applied Energy》</strong>接收。"
+  paper: 2026-pv-surface-temperature
+- month: '2026-10'
+  type: paper
+  en: "<strong>Applied Energy</strong> accepted our terrain-aware deep learning study on rooftop photovoltaic potential across different time horizons."
+  zh: "面向不同评估时段、考虑地形影响的屋顶光伏潜力深度学习研究获<strong>《Applied Energy》</strong>接收。"
+  paper: 2026-terrain-aware-rooftop
+- month: '2026-10'
+  type: paper
+  en: "<strong>Applied Energy</strong> accepted our study on reducing the labels needed to map centralized and distributed photovoltaic installations worldwide."
+  zh: "关于减少全球集中式与分布式光伏制图所需标注的研究获<strong>《Applied Energy》</strong>接收。"
+  paper: 2026-label-efficient-pv
+- month: '2026-09'
+  type: talk
+  en: "Zhiling Guo chaired a session on interdisciplinary energy transitions connecting technology, AI, systems, cities and society in Jeju, South Korea."
+  zh: "郭直灵在韩国济州主持跨学科能源转型专题，讨论技术、人工智能、系统、城市与社会之间的联系。"
+- month: '2026-08'
+  type: paper
+  en: "<strong>Cell Reports Physical Science</strong> accepted our paper on passive cooling to mitigate climate-induced performance losses in photovoltaics."
+  zh: "关于用被动冷却缓解气候变化所致光伏性能损失的论文获<strong>《Cell Reports Physical Science》</strong>接收。"
+  paper: 2026-passive-cooling
+- month: '2026-07'
+  type: talk
+  en: "Zhiling Guo spoke in Harbin about integrating AI and data science with Harbin Ice and Snow World."
+  zh: "郭直灵在哈尔滨作报告，探讨人工智能与数据科学在哈尔滨冰雪大世界的应用。"
+- month: '2026-07'
+  type: award
+  en: "Our global assessment of facade and rooftop photovoltaic potential received the <strong>Nexus High Citation Award</strong> in Oxford, UK."
+  zh: "全球建筑立面与屋顶光伏潜力评估研究在英国牛津获 <strong>Nexus 高被引论文奖</strong>。"
+  paper: 2025-global-bipv-potential
+- month: '2026-07'
+  type: talk
+  en: "Zhiling Guo spoke as a representative at the “Enchanting Beautiful China, Beautiful HK” experience day in Hong Kong, promoting green transition and sustainability."
+  zh: "郭直灵在香港举行的“Enchanting Beautiful China, Beautiful HK”体验日担任发言代表，分享绿色转型与可持续发展议题。"
+- month: '2026-05'
+  type: paper
+  en: "The <strong>ISPRS Journal of Photogrammetry and Remote Sensing</strong> accepted PANEL, our photovoltaic vision-language model for zero-shot and few-shot remote sensing."
+  zh: "光伏视觉语言模型 PANEL 的研究获<strong>《ISPRS Journal of Photogrammetry and Remote Sensing》</strong>接收，面向遥感影像中的零样本与少样本解译。"
+  paper: 2026-panel
+- month: '2026-05'
+  type: talk
+  en: "Zhiling Guo chaired a discussion in Ningbo on industry perspectives on the future of AI and energy."
+  zh: "郭直灵在宁波主持专题讨论，从产业视角探讨人工智能与能源的未来。"
+- month: '2026-05'
+  type: talk
+  en: "Zhiling Guo presented AI-driven methods for urban solar potential assessment at Ningbo University."
+  zh: "郭直灵在宁波大学作报告，介绍人工智能驱动的城市太阳能潜力评估方法。"
+- month: '2026-02'
+  type: talk
+  en: "Zhiling Guo gave a presentation at the Second International Workshop on Data Science in Hong Kong."
+  zh: "郭直灵在香港举行的第二届数据科学国际研讨会上作报告。"
+- month: '2026-01'
+  type: paper
+  en: "<strong>Renewable Energy</strong> accepted our study on synthesizing images and aligned masks for photovoltaic segmentation with text-to-image generative AI."
+  zh: "利用文生图模型生成影像及对齐掩膜、用于光伏分割的研究获<strong>《Renewable Energy》</strong>接收。"
+  paper: 2026-synthpv
+- month: '2026-01'
+  type: paper
+  en: "<strong>Applied Energy</strong> accepted our end-to-end framework for estimating urban facade photovoltaic potential over arbitrary planning horizons."
+  zh: "面向任意规划时段的城市立面光伏潜力端到端评估研究获<strong>《Applied Energy》</strong>接收。"
+  paper: 2026-anytime-facade
+- month: '2026-01'
+  type: paper
+  en: "<strong>IEEE Transactions on Geoscience and Remote Sensing</strong> accepted our paper on semantic 3D reconstruction from a single remote sensing image with a pretrained diffusion model."
+  zh: "利用预训练扩散模型从单幅遥感影像进行语义三维重建的论文获<strong>《IEEE Transactions on Geoscience and Remote Sensing》</strong>接收。"
+  paper: 2026-semantic-3d
+- month: '2025-12'
+  type: talk
+  en: "Zhiling Guo presented at the Second Beijing–Hong Kong–Shanghai Symposium on Energy Transition and Climate Change in Shanghai."
+  zh: "郭直灵在上海举行的第二届京港沪能源转型与气候变化研讨会上作报告。"
+- month: '2025-12'
+  type: talk
+  en: "Zhiling Guo presented the global assessment of facade and rooftop photovoltaic potential at an <strong>ICAE 2025</strong> panel in Bangkok."
+  zh: "郭直灵在曼谷 <strong>ICAE 2025</strong> 专题讨论中介绍全球建筑立面与屋顶光伏潜力评估研究。"
+  paper: 2025-global-bipv-potential
+- month: '2025-11'
+  type: talk
+  en: "Zhiling Guo spoke at Kyoto University about combining AI and GIS to analyse the solar potential of buildings."
+  zh: "郭直灵在京都大学作报告，介绍如何结合人工智能与地理信息系统分析建筑太阳能潜力。"
+- month: '2025-11'
+  type: paper
+  en: "<strong>Applied Energy</strong> accepted our data-driven method for predicting fine-grained facade solar irradiance."
+  zh: "数据驱动的建筑立面精细尺度太阳辐照度预测研究获<strong>《Applied Energy》</strong>接收。"
+  paper: 2025-solarcvit
+- month: '2025-11'
+  type: talk
+  en: "Zhiling Guo presented research on assessing photovoltaic potential for buildings at Peking University."
+  zh: "郭直灵在北京大学作报告，介绍建筑光伏潜力评估研究。"
+- month: '2025-10'
+  type: award
+  en: "Zhiling Guo received the Best Presentation Award at the <strong>MI Green Power Innovation Conference</strong>."
+  zh: "郭直灵获 <strong>MI Green Power Innovation Conference</strong> 最佳报告奖。"
+- month: '2025-10'
+  type: talk
+  en: "Zhiling Guo presented work on spatiotemporal renewable energy evaluation at the <strong>GPIC-3</strong> panel with <strong>REM2025</strong> in Yancheng."
+  zh: "郭直灵在盐城 <strong>GPIC-3</strong> 与 <strong>REM2025</strong> 专题讨论中介绍可再生能源时空评估研究。"
+- month: '2025-07'
+  type: talk
+  en: "At the <strong>CUE 2025</strong> Nexus panel, Zhiling Guo presented the global photovoltaic assessment combining 3D building footprints and spatiotemporal datasets."
+  zh: "郭直灵在 <strong>CUE 2025</strong> Nexus 专题讨论中介绍结合三维建筑足迹与时空数据的全球光伏潜力评估。"
+  paper: 2025-global-bipv-potential
+- month: '2025-07'
+  type: talk
+  en: "Zhiling Guo presented the use of generative AI for smart energy data generation at the <strong>CUE 2025</strong> CCRP workshop."
+  zh: "郭直灵在 <strong>CUE 2025</strong> CCRP 工作坊作报告，介绍如何利用生成式人工智能构建智慧能源数据。"
+- month: '2025-07'
+  type: visit
+  en: "Zhiling Guo joined RICRI colleagues on visits to the University of Tokyo, Keio University and Daigas Group in Japan."
+  zh: "郭直灵与 RICRI 成员赴日本交流，走访东京大学、庆应义塾大学和大阪燃气集团等机构。"
+- month: '2025-06'
+  type: paper
+  en: "<strong>Renewable and Sustainable Energy Reviews</strong> accepted our review of blockchain consensus mechanisms for peer-to-peer electricity trading."
+  zh: "关于点对点电力交易中区块链共识机制的综述获<strong>《Renewable and Sustainable Energy Reviews》</strong>接收。"
+- month: '2025-06'
+  type: paper
+  en: "<strong>Renewable and Sustainable Energy Reviews</strong> accepted our study on the UAV-enabled low-altitude economy for low-carbon smart cities."
+  zh: "关于借助无人机低空经济推进低碳智慧城市的研究获<strong>《Renewable and Sustainable Energy Reviews》</strong>接收。"
+- month: '2025-05'
+  type: paper
+  en: "<strong>Applied Energy</strong> accepted our rooftop photovoltaic potential assessment method using deep learning with spatiotemporal features."
+  zh: "融合时空特征的屋顶光伏潜力深度学习评估方法获<strong>《Applied Energy》</strong>接收。"
+  paper: 2025-rooftop-pv-deep-learning
+- month: '2025-02'
+  type: paper
+  en: "<strong>Nexus</strong> accepted our global estimate of building-integrated facade and rooftop photovoltaic potential using 3D footprints and spatiotemporal datasets."
+  zh: "结合三维建筑足迹与时空数据评估全球立面及屋顶光伏潜力的研究获<strong>《Nexus》</strong>接收。"
+  paper: 2025-global-bipv-potential
+- month: '2025-02'
+  type: paper
+  en: "<strong>Applied Energy</strong> accepted our study combining deep learning and remote sensing land-use classification to assess urban photovoltaic potential."
+  zh: "结合深度学习与遥感用地分类评估城市光伏潜力的研究获<strong>《Applied Energy》</strong>接收。"
+  paper: 2025-pv-land-classification
+- month: '2025-01'
+  type: paper
+  en: "<strong>Advances in Applied Energy</strong> accepted our paper combining AIoT, GIS and meteorology to assess building facade solar potential."
+  zh: "融合智能物联、地理信息系统与气象数据评估建筑立面太阳能潜力的论文获<strong>《Advances in Applied Energy》</strong>接收。"
+  paper: 2025-facade-solar-aiot-gis

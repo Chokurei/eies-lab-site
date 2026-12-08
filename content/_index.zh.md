@@ -81,14 +81,11 @@ sections:
           image: home/case-resilience.jpg
           status: active
 
-  - block: collection
+  - block: lab-news
     id: news
     content:
-      title: '<span class="sec-eyebrow">最新动态</span>新闻'
-      text: '<a class="section-link" href="news/">全部新闻 →</a>'
+      title: 新闻
       count: 3
-      filters: { folders: [news] }
-    design: { view: date-title-summary }
 
   - block: markdown
     id: join

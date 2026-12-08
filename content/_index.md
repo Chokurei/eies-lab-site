@@ -83,14 +83,11 @@ sections:
           image: home/case-resilience.jpg
           status: active
 
-  - block: collection
+  - block: lab-news
     id: news
     content:
-      title: '<span class="sec-eyebrow">Latest</span>News'
-      text: '<a class="section-link" href="news/">All news →</a>'
+      title: News
       count: 3
-      filters: { folders: [news] }
-    design: { view: date-title-summary }
 
   - block: markdown
     id: join

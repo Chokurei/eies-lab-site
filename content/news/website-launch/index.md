@@ -1,4 +1,5 @@
 ---
+draft: true
 title: New lab website (test version)
 title_zh: 实验室新网站（测试版）
 date: 2026-10-20

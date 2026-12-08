@@ -1,0 +1,58 @@
+{{/* News rows from data/news.yaml. Input: dict items, full (News page: year groups + type filter). */}}
+{{ $zh := eq site.Language.Lang "zh" }}
+{{ $kinds := dict "paper" (slice "hero/document-text" "Papers" "论文") "talk" (slice "hero/microphone" "Talks" "报告") "award" (slice "hero/trophy" "Awards" "获奖") "visit" (slice "hero/globe-asia-australia" "Visits" "交流") }}
+{{ $full := .full }}
+{{ $groups := slice }}
+{{ if $full }}
+  {{ range .items }}{{ $y := substr .month 0 4 }}{{ if not (in $groups $y) }}{{ $groups = $groups | append $y }}{{ end }}{{ end }}
+{{ else }}{{ $groups = slice "" }}{{ end }}
+{{ $items := .items }}
+{{ if $full }}
+<div class="nl-filter" role="group" aria-label="{{ cond $zh "按类型筛选" "Filter by type" }}">
+  <button type="button" data-news-filter="all" aria-pressed="true">{{ cond $zh "全部" "All" }}</button>
+  {{ range slice "paper" "talk" "award" "visit" }}{{ $k := index $kinds . }}<button type="button" data-news-filter="{{ . }}" aria-pressed="false">{{ partial "functions/get_icon" (dict "name" (index $k 0) "attributes" "aria-hidden=\"true\"") }}{{ index $k (cond $zh 2 1) }}</button>{{ end }}
+</div>
+{{ end }}
+<div class="nl-list{{ if $full }} nl-list-full{{ end }}">
+  {{ range $year := $groups }}
+  {{ if $full }}<section class="nl-year" data-year="{{ $year }}"><h2 class="nl-year-title">{{ $year }}</h2>{{ end }}
+    {{ $prev := "" }}
+    {{ range $items }}{{ if or (not $full) (hasPrefix .month $year) }}
+      {{ $kind := index $kinds (.type | default "paper") }}
+      {{ $paper := false }}{{ with .paper }}{{ $paper = site.GetPage (printf "/publications/%s" .) }}{{ end }}
+      {{ $date := time.AsTime (printf "%s-01" .month) }}
+      <article class="nl-row{{ if and $full (eq .month $prev) }} nl-repeat{{ end }}" data-type="{{ .type }}" data-month="{{ .month }}">
+        <time datetime="{{ .month }}">{{ if $full }}{{ $date.Format (cond $zh "1月" "January") }}{{ else }}{{ $date.Format (cond $zh "2006年1月" "January 2006") }}{{ end }}</time>
+        <div class="nl-item">
+          <span class="nl-icon" title="{{ index $kind (cond $zh 2 1) }}">{{ partial "functions/get_icon" (dict "name" (index $kind 0) "attributes" "aria-hidden=\"true\"") }}<span class="sr-only">{{ index $kind (cond $zh 2 1) }}</span></span>
+          <span>{{ index . site.Language.Lang | safeHTML }}{{ with $paper }} <a class="nl-paper-link" href="{{ .RelPermalink }}">{{ cond $zh "相关论文" "Related paper" }}<span aria-hidden="true"> →</span></a>{{ end }}</span>
+        </div>
+        {{ with $paper }}{{ with .Resources.GetMatch "featured*" }}{{ $t := .Fill "320x200 Center webp q78" }}
+        <a class="nl-thumb" href="{{ $paper.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy"></a>
+        {{ end }}{{ end }}
+      </article>
+      {{ $prev = .month }}
+    {{ end }}{{ end }}
+  {{ if $full }}</section>{{ end }}
+  {{ end }}
+</div>
+{{ if $full }}
+<script>
+(function () {
+  var buttons = document.querySelectorAll('[data-news-filter]');
+  function apply(type) {
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.newsFilter === type)); });
+    document.querySelectorAll('.nl-year').forEach(function (year) {
+      var prev = '', shown = 0;
+      year.querySelectorAll('.nl-row').forEach(function (row) {
+        var show = type === 'all' || row.dataset.type === type;
+        row.hidden = !show;
+        if (show) { row.classList.toggle('nl-repeat', row.dataset.month === prev); prev = row.dataset.month; shown++; }
+      });
+      year.hidden = !shown;
+    });
+  }
+  buttons.forEach(function (b) { b.addEventListener('click', function () { apply(b.dataset.newsFilter); }); });
+})();
+</script>
+{{ end }}

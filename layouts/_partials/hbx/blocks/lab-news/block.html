@@ -1,0 +1,8 @@
+<div class="md-block max-w-6xl mx-auto px-6">
+  <header class="md-head">
+    <p class="md-eyebrow">{{ cond (eq site.Language.Lang "zh") "最新动态" "Latest" }}</p>
+    <h2 class="md-title">{{ .wcBlock.content.title }}</h2>
+  </header>
+  {{ partial "news-rows" (dict "items" (first .wcBlock.content.count hugo.Data.news)) }}
+  <a class="section-link" href="{{ "news/" | relLangURL }}">{{ cond (eq site.Language.Lang "zh") "全部新闻" "All news" }} →</a>
+</div>
