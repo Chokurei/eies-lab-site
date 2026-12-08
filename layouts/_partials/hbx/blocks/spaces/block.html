@@ -3,7 +3,7 @@
      content: eyebrow, title, lead?, interfaces? [{name, icon}],
               pathway {eyebrow?, title?, items [{name, description, image (under assets/media/), status: active | emerging | planning}]},
               built {title, lead?, items [{name, kind, stages [pathway step numbers], tagline?, description, video? (assets/, muted H.264 loop),
-                     poster (assets/), metrics [{value, label}], layers [names], layer_prefix? (default "L")}]}
+                     poster (assets/, sets the media aspect ratio), metrics [{value, label}], layers [names], layer_prefix? (default "L")}]}
      Rows alternate: every second system puts its video on the right.
      The loop video starts when it scrolls into view; reduced motion / data-saver keep the poster. JS: assets/js/spaces-loop.js */}}
 {{ $c := .wcBlock.content }}
@@ -59,10 +59,11 @@
     </div>
     {{ range .items }}
     <article class="sp-sys">
-      <figure class="sp-sys-media">
-        {{ with .poster }}{{ with resources.Get . }}{{ $img := .Resize "960x webp q80" }}
+      {{ $poster := false }}{{ with .poster }}{{ $poster = resources.Get . }}{{ end }}
+      <figure class="sp-sys-media"{{ with $poster }} style="aspect-ratio: {{ .Width }} / {{ .Height }}"{{ end }}>
+        {{ with $poster }}{{ $img := .Resize "960x webp q80" }}
         <img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="" loading="lazy">
-        {{ end }}{{ end }}
+        {{ end }}
         {{ with .video }}{{ with resources.Get . }}
         <video muted playsinline loop preload="none" tabindex="-1" aria-hidden="true" data-sp-loop data-src="{{ .RelPermalink }}"></video>
         {{ end }}{{ end }}

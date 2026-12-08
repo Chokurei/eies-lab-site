@@ -50,7 +50,7 @@ sections:
             kind: 平台
             stages: [1]
             tagline: 一个平台，覆盖每一个议题。
-            description: 一个三维平台，把城市里分散的数据与模型汇到一起，服务于极端天气下的城市韧性：城市数据中心把每一栋建筑放进三维地图，专题分析把一场灾害从数据、分析一路做到一键报告，开放接口让你按统一标准接入自己的数据与模型。
+            description: 一个三维平台，把城市里分散的数据与模型汇到一起，服务于极端天气下的城市韧性：韧性分析把一场灾害从数据、分析一路做到一键报告，城市数据中心把每一栋建筑放进三维地图，开放接口让你按统一标准接入自己的数据与模型。
             video: media/spaces/ipt4u-loop.mp4
             poster: media/spaces/ipt4u-poster.jpg
             metrics:
@@ -61,5 +61,5 @@ sections:
               - value: 一键
                 label: 从选定的灾害事件直接生成可下载的报告
             layer_prefix: ""
-            layers: [城市数据中心, 专题分析, 开放接口]
+            layers: [城市韧性, 城市数据中心, 开放接口]
 ---
