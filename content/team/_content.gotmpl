@@ -24,7 +24,7 @@
   {{ $prefix := cond $zh "/zh" "" }}
   {{ $.AddPage (dict "kind" "page" "path" (printf "%s-publications" $slug) "url" (printf "%s/team/%s/publications/" $prefix $slug) "title" (printf "%s · %s" (cond $zh "论文" "Publications") $title) "build" (dict "list" "never" "render" "always") "params" (dict "sections" $archive)) }}
   {{ range $publications }}
-    {{ if in .authors $slug }}
+    {{ if and (in .authors $slug) (or (not (isset $base "publication_allowlist")) (in $base.publication_allowlist .slug)) }}
       {{/* Carry only dates needed for Hugo's visibility checks. Copying past
            article dates also changes the Team section's date and global sidebar
            order. The visible date continues to come from the original Page. */}}

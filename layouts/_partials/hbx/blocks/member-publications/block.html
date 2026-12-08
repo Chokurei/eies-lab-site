@@ -5,6 +5,14 @@
 {{ $papers := partial "member/papers" $slug }}
 {{/* Featured papers first, then the most recent others, up to six cards. */}}
 {{ $shown := first 6 (union (where $papers "Params.featured" true) $papers) }}
+{{ with (index hugo.Data.authors $slug).selected_papers }}
+  {{ $shown = slice }}
+  {{ range . }}
+    {{ with site.GetPage (printf "/publications/%s" .) }}
+      {{ if in $papers . }}{{ $shown = $shown | append . }}{{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
 {{ if $all }}{{ $shown = $papers }}{{ end }}
 <div class="mp-shell">
   {{ if $archive }}<a class="hs-link mp-back-link" href="{{ printf "team/%s/" $slug | relLangURL }}"><span aria-hidden="true">←</span> {{ cond $zh "返回个人主页" "Back to Profile" }}</a>{{ end }}

@@ -10,4 +10,8 @@
     {{ with site.GetPage .source }}{{ $papers = $papers | append . }}{{ end }}
   {{ end }}
 {{ end }}
+{{ $member := index hugo.Data.authors $slug }}
+{{ if isset $member "publication_allowlist" }}
+  {{ $papers = where $papers "File.ContentBaseName" "in" $member.publication_allowlist }}
+{{ end }}
 {{ return (sort (uniq $papers) "Date" "desc") }}

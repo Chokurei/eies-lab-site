@@ -838,6 +838,20 @@ a.mp-talk:hover .mp-talk-arrow { background: var(--u-black); color: var(--u-whit
 :is(#member-paper, #member-work) .mp-article-content { margin-top: 2.5rem; font-size: 1.0625rem; }
 :is(#member-paper, #member-work) .mp-detail-figure { margin: 2.5rem 0 0; }
 :is(#member-paper, #member-work) .mp-detail-figure figcaption { margin-top: .875rem; }
+.mp-deep { --rule: color-mix(in srgb, currentColor 22%, transparent); }
+.mp-deep-index { display: flex; flex-wrap: wrap; align-items: baseline; gap: .6rem 1.3rem; padding: 1rem 0; border-block: 1px solid var(--rule); }
+.mp-deep-index strong { margin-inline-end: auto; }
+.mp-deep-index a { text-underline-offset: .22em; font-size: .9rem; }
+.mp-deep-section { margin-block: clamp(2rem, 6vw, 4.5rem); scroll-margin-top: 6rem; }
+.mp-deep-kicker { font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.mp-deep-metric { display: flex; align-items: baseline; flex-wrap: wrap; gap: .25rem .65rem; margin: .5rem 0 1rem; }
+.mp-deep-metric strong { font: inherit; font-size: clamp(1.5rem, 1.25rem + 1vw, 1.875rem); font-weight: 600; line-height: 1.25; }
+.mp-deep-metric span { max-width: 32ch; }
+.mp-deep-section h2 { font-weight: 700; font-size: clamp(1.35rem, 3vw, 2rem); }
+.mp-deep-plate img { display: block; width: 100%; max-height: 76vh; object-fit: contain; background: white; }
+.mp-deep-plate a { display: block; cursor: zoom-in; }
+.mp-deep-reading, .mp-deep-scope p:not(.mp-deep-kicker) { line-height: 1.8; margin: 1rem 0; }
+.mp-deep-scope { border-inline-start: .2rem solid currentColor; padding-inline-start: clamp(1rem, 3vw, 2rem); }
 .mp-paper-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--u-line); }
 :is(#member-paper, #member-work) .mp-paper-foot .mp-topics { gap: .5rem; margin: 0; }
 :is(#member-paper, #member-work) .mp-paper-foot .mp-topics li { padding: .375rem .75rem; border-radius: 999px; background: var(--u-chip); color: var(--u-black); font-weight: 500; }

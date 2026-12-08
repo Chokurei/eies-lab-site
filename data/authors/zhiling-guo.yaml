@@ -1,4 +1,30 @@
 slug: zhiling-guo
+publication_allowlist:
+  - 2023-dsrnet
+  - 2023-genpv
+  - 2023-pv-land-use
+  - 2023-informal-rooftops
+  - 2023-pv-constraint-refinement
+  - 2023-transpv
+  - 2024-generative-pv-augmentation
+  - 2025-facade-solar-aiot-gis
+  - 2025-solarcvit
+  - 2025-global-bipv-potential
+  - 2025-pv-land-classification
+  - 2025-rooftop-pv-deep-learning
+  - 2026-anytime-facade
+  - 2026-label-efficient-pv
+  - 2026-semantic-3d
+  - 2026-panel
+  - 2026-passive-cooling
+  - 2026-pv-surface-temperature
+  - 2026-synthpv
+  - 2026-terrain-aware-rooftop
+selected_papers:
+  - 2025-facade-solar-aiot-gis
+  - 2025-global-bipv-potential
+  - 2026-panel
+  - 2026-semantic-3d
 schema: hugoblox/author/v1
 is_owner: true
 status:

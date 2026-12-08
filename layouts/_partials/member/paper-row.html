@@ -14,14 +14,13 @@
     </div>{{ end }}
   </article>
 {{ else }}
-  {{ $role := partial "member/role-label" (partial "member/author-role" (dict "paper" $paper "member" $member)) }}
   {{ $short := $venue | plainify | replaceRE `,.*$` "" }}
   {{ $tags := $paper.Params.tags | default slice }}
   <article class="mp-pub">
     <a class="mp-pub-link" href="{{ $url }}" aria-labelledby="mp-paper-{{ $paper.File.UniqueID }}">
       {{ partial "member/cover" (dict "paper" $paper) }}
       <div class="mp-pub-copy">
-        <p class="mp-pub-topic">{{ with index $tags 0 }}<span>{{ . }}</span>{{ end }}{{ with $role }}<span class="mp-role-pill">{{ . }}</span>{{ end }}</p>
+        {{ with index $tags 0 }}<p class="mp-pub-topic"><span>{{ . }}</span></p>{{ end }}
         <h3 id="mp-paper-{{ $paper.File.UniqueID }}">{{ $paper.Title }}</h3>
         {{ with $paper.Params.summary }}<p class="mp-pub-summary">{{ . | plainify }}</p>{{ end }}
         <p class="mp-pub-date"><time datetime="{{ $paper.Date.Format "2006-01-02" }}">{{ if $zh }}{{ $paper.Date.Format "2006年1月2日" }}{{ else }}{{ $paper.Date.Format "Jan 2, 2006" }}{{ end }}</time>{{ with $short }} · <em>{{ . }}</em>{{ end }}</p>

@@ -1,0 +1,36 @@
+{{ $paper := . }}
+{{ $d := .Params.deep_dive }}
+{{ $zh := eq site.Language.Lang "zh" }}
+<div class="mp-deep">
+  <nav class="mp-deep-index" aria-label="{{ cond $zh "深度解读目录" "Research feature contents" }}">
+    <strong>{{ cond $zh "深度解读" "Research feature" }}</strong>
+    <a href="#paper-story">01 · {{ cond $zh "研究问题" "The study" }}</a>
+    <a href="#paper-evidence">02 · {{ cond $zh "读图" "Visual evidence" }}</a>
+    <a href="#paper-scope">03 · {{ cond $zh "结论边界" "Interpretation" }}</a>
+  </nav>
+  <section id="paper-story" class="mp-deep-section">
+    <p class="mp-deep-kicker">01 / {{ cond $zh "研究问题与发现" "Question & findings" }}</p>
+    <div class="mp-deep-metric"><strong>{{ $d.metric }}</strong><span>{{ $d.metric_label }}</span></div>
+    <div class="mp-article-content mp-body">{{ partial "member/rebase-content" (dict "page" $paper "html" $paper.Content) }}</div>
+  </section>
+  <section id="paper-evidence" class="mp-deep-section">
+    <p class="mp-deep-kicker">02 / {{ cond $zh "原文图解" "Visual evidence" }}</p>
+    <h2>{{ $d.evidence_title }}</h2>
+    {{ range slice (dict "file" "featured*" "caption" $paper.Params.image.caption "alt" $paper.Params.image.alt "reading" $d.primary_reading) (dict "file" $paper.Params.result_figure.file "caption" $paper.Params.result_figure.caption "alt" $paper.Params.result_figure.caption "reading" $d.result_reading) }}
+      {{ $v := . }}
+      {{ with $paper.Resources.GetMatch .file }}
+      <figure class="mp-detail-figure mp-deep-plate">
+        <a href="{{ .RelPermalink }}" target="_blank" rel="noopener" title="{{ cond $zh "打开高清原图" "Open full-size figure" }}"><img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" loading="lazy" alt="{{ $v.alt }}"></a>
+        <figcaption>{{ $v.caption }}</figcaption>
+      </figure>
+      <p class="mp-deep-reading">{{ $v.reading }}</p>
+      {{ end }}
+    {{ end }}
+  </section>
+  <section id="paper-scope" class="mp-deep-section mp-deep-scope">
+    <p class="mp-deep-kicker">03 / {{ cond $zh "结论边界" "Interpretation" }}</p>
+    <h2>{{ cond $zh "这些结果适用于哪里？" "How far does the finding carry?" }}</h2>
+    <p>{{ $d.scope }}</p>
+    {{ with $paper.Params.hugoblox.ids.doi }}<a class="hs-link" href="https://doi.org/{{ . }}" target="_blank" rel="noopener">{{ cond $zh "查阅原文" "Read the paper" }} →</a>{{ end }}
+  </section>
+</div>
