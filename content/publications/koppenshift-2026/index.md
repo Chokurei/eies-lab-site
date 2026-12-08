@@ -11,6 +11,7 @@ date: '2026-12-07'
 publication_types: ['article-journal']
 publication: {name: 'Nature Portfolio (Under Review)'}
 featured: true
+member_only: true
 summary: Reconstructs annual one-kilometer global Köppen–Geiger climate trajectories from 1980 to 2100 with a three-layer conservation-constrained spherical–orographic neural network, revealing how moving climate fronts trap wildlands, staple breadbaskets, and sprawling megacities inside multi-decade transitions.
 summary_zh: 提出三层能量水汽守恒球面—地形神经网络 GPS-Net，逐年重建 1980–2100 年全球一公里柯本气候带迁移轨迹，揭示移动气候锋面如何将自然保护地、主粮产区与超大城市长期困在跨年代气候过渡带中，并给出 2050 年窗口关闭前的跨圈层适应路线。
 tags: [Climate-zone transitions, Köppen–Geiger classification, Physics-conserving AI, Breadbasket resilience, Urban adaptation]
