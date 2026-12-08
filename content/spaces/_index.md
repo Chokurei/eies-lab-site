@@ -47,4 +47,20 @@ sections:
               - value: +50%
                 label: solar yield per m² in the best block layout
             layers: [City-scale solar, Shadows & forecast, Parametric PV BIM, Generative blocks, "Land, agri & water"]
+          - name: IPT4U
+            kind: Platform
+            stages: [1]
+            tagline: One platform. Every topic.
+            description: One 3D platform that brings a city's scattered data and models together for extreme-weather resilience — Resilience studies that take a hazard from data to analysis to a one-click report, a City Data Hub with every building in 3D, and an Interface for plugging in your own data and models under one shared standard.
+            video: media/spaces/ipt4u-loop.mp4
+            poster: media/spaces/ipt4u-poster.jpg
+            metrics:
+              - value: "247"
+                label: critical facilities mapped, including 44 hospitals
+              - value: "6"
+                label: city layers, from terrain to typhoons, on one 1 km grid
+              - value: 1 click
+                label: from a chosen event to a downloadable report
+            layer_prefix: ""
+            layers: [Resilience, City Data Hub, Interface]
 ---
