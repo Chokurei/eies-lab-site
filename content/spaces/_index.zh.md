@@ -62,4 +62,13 @@ sections:
                 label: 从选定的灾害事件直接生成可下载的报告
             layer_prefix: ""
             layers: [城市韧性, 城市数据中心, 开放接口]
+          - name: RoboDC
+            kind: 研究预览
+            stages: [2]
+            tagline: 让机器人寻找机房里的热点。
+            description: 面向数据中心能源感知具身智能的物理仿真与学习平台。机器人能否找到固定传感器漏掉的热点，让机房安全地少用一点冷气？目前处于方案阶段，画面为概念渲染。
+            video: media/spaces/robodc-loop.mp4
+            poster: media/spaces/robodc-poster.jpg
+            layer_prefix: ""
+            layers: [可通行机房, 负载迁移, 选择下一站, 热成像扫描, 三高度进风复核, 制冷决策]
 ---

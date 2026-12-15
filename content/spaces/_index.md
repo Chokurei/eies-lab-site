@@ -63,4 +63,13 @@ sections:
                 label: from a chosen event to a downloadable report
             layer_prefix: ""
             layers: [Resilience, City Data Hub, Interface]
+          - name: RoboDC
+            kind: Research preview
+            stages: [2]
+            tagline: Robots for cooler data centers.
+            description: A physics-grounded simulation and learning platform for energy-aware embodied intelligence in data centers. Can a mobile robot find the hot spots that fixed sensors miss, and help the cooling system safely use less energy? At the proposal stage; the footage shows concept renders.
+            video: media/spaces/robodc-loop.mp4
+            poster: media/spaces/robodc-poster.jpg
+            layer_prefix: ""
+            layers: [Traversable hall, Workload shift, Next-stop choice, Thermal scan, Three-height probe, Cooling decision]
 ---
