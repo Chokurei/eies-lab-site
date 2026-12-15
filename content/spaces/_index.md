@@ -72,4 +72,13 @@ sections:
             poster: media/spaces/robodc-poster.jpg
             layer_prefix: ""
             layers: [Traversable hall, Workload shift, Next-stop choice, Thermal scan, Three-height probe, Cooling decision]
+          - name: PolyU Digital Twin
+            kind: Demo
+            stages: [1]
+            tagline: A photoreal campus twin that runs in the browser.
+            description: A digital twin of PolyU's Hung Hom campus that runs entirely in the browser — the Lands Department's photoreal 3D mesh with OpenStreetMap buildings and roads, driven by simulated live data on occupancy, energy, temperature and CO₂ for every building, with day–night, weather, people and traffic, and campus walking navigation down to a single floor.
+            video: media/spaces/polyu-twin-loop.mp4
+            poster: media/spaces/polyu-twin-poster.jpg
+            numbered: false
+            layers: [Photoreal 3D, Live dashboard, Energy heatmap, Floor-level twin, Walking navigation, Street View]
 ---

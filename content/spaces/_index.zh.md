@@ -71,4 +71,13 @@ sections:
             poster: media/spaces/robodc-poster.jpg
             layer_prefix: ""
             layers: [可通行机房, 负载迁移, 选择下一站, 热成像扫描, 三高度进风复核, 制冷决策]
+          - name: PolyU Digital Twin
+            kind: 演示
+            stages: [1]
+            tagline: 照片级实景校园孪生，打开浏览器就能用。
+            description: 在浏览器里直接运行的理大红磡校园数字孪生：香港地政总署照片级实景三维，叠加 OpenStreetMap 建筑与路网，由仿真的实时数据驱动——每栋楼的人数、能耗、温度与 CO₂，昼夜与天气、人车流动，以及精确到楼层的校园步行导航。
+            video: media/spaces/polyu-twin-loop.mp4
+            poster: media/spaces/polyu-twin-poster.jpg
+            numbered: false
+            layers: [照片级实景三维, 实时数据看板, 能耗热力图, 楼层级孪生, 校园步行导航, 谷歌街景]
 ---

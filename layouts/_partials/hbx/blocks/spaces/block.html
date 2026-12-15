@@ -3,7 +3,7 @@
      content: eyebrow, title, lead?, interfaces? [{name, icon}],
               pathway {eyebrow?, title?, items [{name, description, image (under assets/media/), status: active | emerging | planning}]},
               built {title, lead?, items [{name, kind, stages [pathway step numbers], tagline?, description, video? (assets/, muted H.264 loop),
-                     poster (assets/, sets the media aspect ratio), metrics [{value, label}], layers [names], layer_prefix? (default "L")}]}
+                     poster (assets/, sets the media aspect ratio), metrics [{value, label}], layers [names], layer_prefix? (default "L"), numbered? (false: plain chips)}]}
      Rows alternate: every second system puts its video on the right.
      The loop video starts when it scrolls into view; reduced motion / data-saver keep the poster. JS: assets/js/spaces-loop.js */}}
 {{ $c := .wcBlock.content }}
@@ -83,8 +83,8 @@
           {{ range . }}<div><dt>{{ .value }}</dt><dd>{{ .label }}</dd></div>{{ end }}
         </dl>
         {{ end }}
-        {{ $pre := cond (isset . "layer_prefix") .layer_prefix "L" }}
-        {{ with .layers }}<ol class="sp-sys-layers">{{ range $i, $l := . }}<li><span>{{ $pre }}{{ add $i 1 }}</span>{{ $l }}</li>{{ end }}</ol>{{ end }}
+        {{ $pre := cond (isset . "layer_prefix") .layer_prefix "L" }}{{ $num := cond (isset . "numbered") .numbered true }}
+        {{ with .layers }}<ol class="sp-sys-layers">{{ range $i, $l := . }}<li>{{ if $num }}<span>{{ $pre }}{{ add $i 1 }}</span>{{ end }}{{ $l }}</li>{{ end }}</ol>{{ end }}
       </div>
     </article>
     {{ end }}
