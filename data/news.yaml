@@ -3,6 +3,7 @@
   type: paper
   en: "<strong>Solar Energy</strong> accepted our paper on improving photovoltaic segmentation with CLIP guidance when labels are limited."
   zh: "关于在标注有限时利用 CLIP 引导提升光伏分割效果的论文获<strong>《Solar Energy》</strong>接收。"
+  paper: 2026-cap-pv
 - month: '2026-12'
   type: talk
   en: "Zhiling Guo chaired a session and gave an invited talk on AI for Energy at <strong>CUE 2026</strong> in Shenzhen."

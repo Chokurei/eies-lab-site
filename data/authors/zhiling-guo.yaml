@@ -20,6 +20,7 @@ publication_allowlist:
   - 2026-pv-surface-temperature
   - 2026-synthpv
   - 2026-terrain-aware-rooftop
+  - 2026-cap-pv
 selected_papers:
   - 2025-facade-solar-aiot-gis
   - 2025-global-bipv-potential
