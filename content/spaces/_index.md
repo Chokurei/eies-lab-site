@@ -80,7 +80,7 @@ sections:
           - name: Low-Altitude Light Field
             kind: Platform
             tagline: Where the sunlight is, every 5 m and every hour, for buildings and low-altitude flight.
-            description: A 3D light-field environment of Kowloon's urban core — direct sun, sky diffuse light and building reflections resolved on a 5 m voxel grid for every hour of the year, from street level to 120 m. On top sits a low-altitude workbench with drone flight demos, a Hong Kong-wide map of when chasing light gains or loses a drone energy, a net-energy ledger for comparing routes, and nearby spots to perch and recharge.
+            description: A 3D light-field environment of Kowloon's urban core, built for embodied intelligence in low-altitude airspace — direct sun, sky diffuse light and building reflections resolved on a 5 m voxel grid for every hour of the year, from street level to 120 m. Inside it, a drone acts as an embodied agent: it senses the light around it, weighs whether chasing sunlight gains or costs energy anywhere in Hong Kong, chooses its route from a net-energy ledger, and finds nearby spots to perch and recharge.
             video: media/spaces/kowloon-lightfield-loop.mp4
             poster: media/spaces/kowloon-lightfield-poster.jpg
             numbered: false
