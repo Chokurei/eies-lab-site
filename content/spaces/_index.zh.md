@@ -2,7 +2,7 @@
 title: 实验室空间
 type: landing
 # 与 _index.md 结构一一对应。验证路径状态：active（进行中）| emerging（起步中）| planning（规划中）。
-# built.items[].stages：所属验证路径阶段编号（1-4）；video / poster：assets/ 下的路径。
+# built.items[]：video / poster 为 assets/ 下的路径；stages: [n]（可选）标注所属验证路径阶段。
 sections:
   - block: spaces
     id: spaces
@@ -33,7 +33,6 @@ sections:
         items:
           - name: SUNPRINT
             kind: 平台
-            stages: [1]
             tagline: 每一片屋顶、每一面立面、每一块田野、湖面与山地。
             description: 一套把阳光转化为可执行能源智能的空间智能全栈：从城市 2.5D 基底、实景三维，到可调参数的光伏 BIM、生成式街区规划，再到山地、农光与水面的大型光伏阵列。
             video: media/spaces/sunprint-loop.mp4
@@ -48,7 +47,6 @@ sections:
             layers: [城市尺度光伏, 实景三维与功率预测, 参数化光伏 BIM, 生成式街区, 山地、农光与水面]
           - name: IPT4U
             kind: 平台
-            stages: [1]
             tagline: 一个平台，覆盖每一个议题。
             description: 一个三维平台，把城市里分散的数据与模型汇到一起，服务于极端天气下的城市韧性：韧性分析把一场灾害从数据、分析一路做到一键报告，城市数据中心把每一栋建筑放进三维地图，开放接口让你按统一标准接入自己的数据与模型。
             video: media/spaces/ipt4u-loop.mp4
@@ -64,7 +62,6 @@ sections:
             layers: [城市韧性, 城市数据中心, 开放接口]
           - name: RoboDC
             kind: 研究预览
-            stages: [2]
             tagline: 让机器人寻找机房里的热点。
             description: 面向数据中心能源感知具身智能的物理仿真与学习平台。机器人能否找到固定传感器漏掉的热点，让机房安全地少用一点冷气？目前处于方案阶段，画面为概念渲染。
             video: media/spaces/robodc-loop.mp4
@@ -73,18 +70,16 @@ sections:
             layers: [可通行机房, 负载迁移, 选择下一站, 热成像扫描, 三高度进风复核, 制冷决策]
           - name: PolyU Digital Twin
             kind: 演示
-            stages: [1]
             tagline: 照片级实景校园孪生，打开浏览器就能用。
             description: 在浏览器里直接运行的理大红磡校园数字孪生：香港地政总署照片级实景三维，叠加 OpenStreetMap 建筑与路网，由仿真的实时数据驱动——每栋楼的人数、能耗、温度与 CO₂，昼夜与天气、人车流动，以及精确到楼层的校园步行导航。
             video: media/spaces/polyu-twin-loop.mp4
             poster: media/spaces/polyu-twin-poster.jpg
             numbered: false
             layers: [照片级实景三维, 实时数据看板, 能耗热力图, 楼层级孪生, 校园步行导航, 谷歌街景]
-          - name: Kowloon Light Field
+          - name: Low-Altitude Light Field
             kind: 平台
-            stages: [1]
             tagline: 逐时、逐 5 米看清城市里的阳光，服务建筑，也服务低空飞行。
-            description: 九龙核心区的三维光场数字孪生：在 5 米体素网格上逐时解算全年的太阳直射、天空散射与建筑反射，从地面一直到离地 120 米。上层是低空工作台：无人机飞行演示、香港全区追光盈亏相图（追光是赚电还是倒贴电）、比较航线的净电量账本，以及就近可停靠回血的位置。
+            description: 九龙核心区的三维光场环境：在 5 米体素网格上逐时解算全年的太阳直射、天空散射与建筑反射，从地面一直到离地 120 米。上层是低空工作台：无人机飞行演示、香港全区追光盈亏相图（追光是赚电还是倒贴电）、比较航线的净电量账本，以及就近可停靠回血的位置。
             video: media/spaces/kowloon-lightfield-loop.mp4
             poster: media/spaces/kowloon-lightfield-poster.jpg
             numbered: false
