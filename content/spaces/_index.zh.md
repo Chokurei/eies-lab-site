@@ -78,7 +78,7 @@ sections:
             layers: [照片级实景三维, 实时数据看板, 能耗热力图, 楼层级孪生, 校园步行导航, 谷歌街景]
           - name: Low-Altitude Light Field
             kind: 平台
-            tagline: 逐时、逐 5 米看清城市里的阳光，服务建筑，也服务低空飞行。
+            tagline: 逐时、逐 5 米看清城市里的阳光，让无人机能感知它、据此行动。
             description: 九龙核心区的三维光场环境，为低空具身智能而建：在 5 米体素网格上逐时解算全年的太阳直射、天空散射与建筑反射，从地面一直到离地 120 米。无人机在其中作为具身智能体行动——感知身边的光，判断在香港各处追光是赚电还是倒贴电，依据净电量账本选择航线，并找到就近的位置停靠回血。
             video: media/spaces/kowloon-lightfield-loop.mp4
             poster: media/spaces/kowloon-lightfield-poster.jpg
