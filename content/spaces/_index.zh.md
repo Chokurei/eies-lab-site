@@ -80,4 +80,13 @@ sections:
             poster: media/spaces/polyu-twin-poster.jpg
             numbered: false
             layers: [照片级实景三维, 实时数据看板, 能耗热力图, 楼层级孪生, 校园步行导航, 谷歌街景]
+          - name: Kowloon Light Field
+            kind: 平台
+            stages: [1]
+            tagline: 逐时、逐 5 米看清城市里的阳光，服务建筑，也服务低空飞行。
+            description: 九龙核心区的三维光场数字孪生：在 5 米体素网格上逐时解算全年的太阳直射、天空散射与建筑反射，从地面一直到离地 120 米。上层是低空工作台：无人机飞行演示、香港全区追光盈亏相图（追光是赚电还是倒贴电）、比较航线的净电量账本，以及就近可停靠回血的位置。
+            video: media/spaces/kowloon-lightfield-loop.mp4
+            poster: media/spaces/kowloon-lightfield-poster.jpg
+            numbered: false
+            layers: [全年三维方向光场, 直射、散射与反射, 街谷剖切, 无人机飞行演示, 追光盈亏相图, 就近停靠回血]
 ---
