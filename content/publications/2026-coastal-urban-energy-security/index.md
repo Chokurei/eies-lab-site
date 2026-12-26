@@ -119,7 +119,7 @@ body_zh: |-
   您的浏览器不支持内嵌 MP4 播放，请点击 <a class="ces-link" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep1.mp4" target="_blank" rel="noopener noreferrer">观看 1080p 原片</a>。
   </video>
   <div class="ces-video-meta">
-  <span><strong>上集 · 双城物理断层与三阶段耦合总架构（9:27）</strong> · 亦可观看 <a class="ces-link" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep2.mp4" target="_blank" rel="noopener noreferrer">下集：八模型实测验证与空间归因（22:18）&rarr;</a></span>
+  <span><strong>上集 · 双城物理断层与三阶段耦合总架构（9:27）</strong> · 亦可观看 <a class="ces-link" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep2.mp4" target="_blank" rel="noopener noreferrer">下集：十一模型实测验证与空间归因（22:18）&rarr;</a></span>
   <a class="ces-link" href="https://github.com/YonganZhang/Coastal-Urban-Energy-Security/releases/download/v1.0.0/coastal-energy-ep1.mp4" target="_blank" rel="noopener noreferrer">直链下载 MP4 &darr;</a>
   </div>
   </div>
@@ -176,7 +176,7 @@ body_zh: |-
   </div>
   <div class="ces-fig-card">
   <div class="ces-fig-media"><a href="https://yonganzhang.github.io/Coastal-Urban-Energy-Security/" target="_blank" rel="noopener noreferrer" aria-label="打开中英双语独立交互展示官网"><img src="https://chokurei.github.io/eies-lab-site/publications/2026-coastal-urban-energy-security/site_preview.png" width="2880" height="1880" alt="独立交互展示官网预览" loading="lazy"></a></div>
-  <div class="ces-fig-body"><div class="ces-fig-kicker">独立交互式门户 · 点击访问</div><h3 class="ces-fig-title">在线体验八模型实测排行榜、Shapley 归因交互器与双集导读影院</h3><p class="ces-fig-desc">前往 <a class="ces-link" href="https://yonganzhang.github.io/Coastal-Urban-Energy-Security/" target="_blank" rel="noopener noreferrer">中英双语独立交互官网 &rarr;</a> 自由排序实测风暴基准榜单、切换三阶段归因图谱并一键复现实验代码。</p></div>
+  <div class="ces-fig-body"><div class="ces-fig-kicker">独立交互式门户 · 点击访问</div><h3 class="ces-fig-title">在线体验十一模型实测排行榜、Shapley 归因交互器与双集导读影院</h3><p class="ces-fig-desc">前往 <a class="ces-link" href="https://yonganzhang.github.io/Coastal-Urban-Energy-Security/" target="_blank" rel="noopener noreferrer">中英双语独立交互官网 &rarr;</a> 自由排序实测风暴基准榜单、切换三阶段归因图谱并一键复现实验代码。</p></div>
   </div>
   </div>
   </div>
