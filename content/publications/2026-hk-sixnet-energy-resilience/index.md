@@ -111,22 +111,22 @@ h3.hk6-fig-title{font-size:1.05rem !important;font-weight:750 !important;color:v
 <div class="hk6-video-grid">
 <div class="hk6-video-shell">
 <video controls playsinline preload="none" aria-labelledby="hk6-video-heading" poster="https://chokurei.github.io/eies-lab-site/publications/2026-hk-sixnet-energy-resilience/featured.png">
-<source src="https://github.com/YonganZhang/HK-SixNet-Energy-Resilience/releases/download/v1.0.0/hk-sixnet-ep1-bg.mp4" type="video/mp4">
-Your browser does not support embedded MP4 playback. <a class="hk6-link" href="https://github.com/YonganZhang/HK-SixNet-Energy-Resilience/releases/download/v1.0.0/hk-sixnet-ep1-bg.mp4" target="_blank" rel="noopener noreferrer">Watch Episode 1 MP4</a>.
+<source src="https://github.com/YonganZhang/HK-SixNet-Energy-Resilience/releases/download/v1.0.0/hk-sixnet-ep1-bg-en.mp4" type="video/mp4">
+Your browser does not support embedded MP4 playback. <a class="hk6-link" href="https://github.com/YonganZhang/HK-SixNet-Energy-Resilience/releases/download/v1.0.0/hk-sixnet-ep1-bg-en.mp4" target="_blank" rel="noopener noreferrer">Watch Episode 1 (English)</a>.
 </video>
 <div class="hk6-video-meta">
-<span>Episode 1: Research Background, Gaps &amp; Six-Network Paradigm (1080p)</span>
-<a class="hk6-link" href="https://github.com/YonganZhang/HK-SixNet-Energy-Resilience/releases/download/v1.0.0/hk-sixnet-ep1-bg.mp4" target="_blank" rel="noopener noreferrer">Download Episode 1</a>
+<span>Episode 1: Research Background, Gaps &amp; Six-Network Paradigm (1080p · English)</span>
+<span><a class="hk6-link" href="https://github.com/YonganZhang/HK-SixNet-Energy-Resilience/releases/download/v1.0.0/hk-sixnet-ep1-bg-en.mp4" target="_blank" rel="noopener noreferrer">English MP4</a> · <a class="hk6-link" href="https://github.com/YonganZhang/HK-SixNet-Energy-Resilience/releases/download/v1.0.0/hk-sixnet-ep1-bg.mp4" target="_blank" rel="noopener noreferrer">中文版 MP4</a></span>
 </div>
 </div>
 <div class="hk6-video-shell">
 <video controls playsinline preload="none" poster="https://chokurei.github.io/eies-lab-site/publications/2026-hk-sixnet-energy-resilience/fig4_buffers.png">
-<source src="https://github.com/YonganZhang/HK-SixNet-Energy-Resilience/releases/download/v1.0.0/hk-sixnet-ep2-res.mp4" type="video/mp4">
-Your browser does not support embedded MP4 playback. <a class="hk6-link" href="https://github.com/YonganZhang/HK-SixNet-Energy-Resilience/releases/download/v1.0.0/hk-sixnet-ep2-res.mp4" target="_blank" rel="noopener noreferrer">Watch Episode 2 MP4</a>.
+<source src="https://github.com/YonganZhang/HK-SixNet-Energy-Resilience/releases/download/v1.0.0/hk-sixnet-ep2-res-en.mp4" type="video/mp4">
+Your browser does not support embedded MP4 playback. <a class="hk6-link" href="https://github.com/YonganZhang/HK-SixNet-Energy-Resilience/releases/download/v1.0.0/hk-sixnet-ep2-res-en.mp4" target="_blank" rel="noopener noreferrer">Watch Episode 2 (English)</a>.
 </video>
 <div class="hk6-video-meta">
-<span>Episode 2: Four Core Discoveries &amp; Three-Tier Planning Blueprint (1080p)</span>
-<a class="hk6-link" href="https://github.com/YonganZhang/HK-SixNet-Energy-Resilience/releases/download/v1.0.0/hk-sixnet-ep2-res.mp4" target="_blank" rel="noopener noreferrer">Download Episode 2</a>
+<span>Episode 2: Four Core Discoveries &amp; Three-Tier Planning Blueprint (1080p · English)</span>
+<span><a class="hk6-link" href="https://github.com/YonganZhang/HK-SixNet-Energy-Resilience/releases/download/v1.0.0/hk-sixnet-ep2-res-en.mp4" target="_blank" rel="noopener noreferrer">English MP4</a> · <a class="hk6-link" href="https://github.com/YonganZhang/HK-SixNet-Energy-Resilience/releases/download/v1.0.0/hk-sixnet-ep2-res.mp4" target="_blank" rel="noopener noreferrer">中文版 MP4</a></span>
 </div>
 </div>
 </div>
