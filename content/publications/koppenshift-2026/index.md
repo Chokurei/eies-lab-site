@@ -22,18 +22,15 @@ tags_zh:
   - 全球主粮韧性
   - 城市气候适应
 links:
-  - type: site
-    label: 3D Digital-Twin Köppen Earth
-    url: https://st.yongan.site/share-bj/koppenshift/globe.html
   - type: project
     label: Interactive Research Portal (v4.1)
     url: https://st.yongan.site/share-bj/koppenshift/
-  - type: video
-    label: Research Explainer Film (1080p)
-    url: https://st.yongan.site/share-bj/koppenshift/assets/video/koppenshift_explainer_1080p.mp4
   - type: code
     label: Reproducible v4.1 Capsule (SHA-256 Verified)
     url: https://st.yongan.site/share-bj/koppenshift/capsule/README_CAPSULE.md
+  - type: site
+    label: 3D Conceptual Earth Demo (WebGL)
+    url: https://st.yongan.site/share-bj/koppenshift/globe.html
 image:
   caption: 'Annual 0.25°-to-1-km global Köppen–Geiger climate-zone migration and multi-decadal terrestrial transition dynamics (1980–2100).'
   caption_zh: 1980–2100 年全球 0.25° 至一公里逐年柯本气候带迁移与陆表多圈层过渡带驻留总览。
@@ -122,7 +119,7 @@ image:
 </div>
 <div class="ks-fig-card">
 <div class="ks-fig-media"><img src="https://chokurei.github.io/eies-lab-site/publications/koppenshift-2026/fig5_urban_lockin_and_drivers.png" alt="Global urban coupling across 6,997 cities with proximity stratification and Shapley attribution" loading="lazy"></div>
-<div class="ks-fig-body"><div class="ks-fig-kicker">Fig. 5 · Global Urban Coupling</div><h3 class="ks-fig-title">Outward Urban Growth &amp; Proximity-Stratified Boundary Exposure</h3><p class="ks-fig-desc">Coupled footprints across 6,997 cities house 1.03 billion deduplicated 2020 baseline residents under SSP2-4.5—comprising 457.9 million (44.6%) directly crossed or growth-ring-severed across 373 agglomerations, 119.6 million (11.7%) within 50 km (56.3% combined ≤50 km), 45.6 million (4.4%) at 50–100 km, and 403.3 million (39.3%) in far-field (&gt;100 km) expansion-led closing.</p></div>
+<div class="ks-fig-body"><div class="ks-fig-kicker">Fig. 5 · Global Urban Coupling</div><h3 class="ks-fig-title">Outward Urban Growth &amp; Proximity-Stratified Boundary Exposure</h3><p class="ks-fig-desc">Coupled footprints across 6,997 cities house 1.03 billion deduplicated 2020 baseline residents under SSP2-4.5—comprising 577.6 million (56.3%) within 50 km, of whom 457.9 million (44.6%) live in 531 directly crossed or growth-ring-severed cities (including 401 ring-cut cities across 373 agglomerations), alongside 45.6 million (4.4%) at 50–100 km and 403.3 million (39.3%) in far-field (&gt;100 km) expansion-led closing.</p></div>
 </div>
 <div class="ks-fig-card">
 <div class="ks-fig-media"><img src="https://chokurei.github.io/eies-lab-site/publications/koppenshift-2026/fig6_global_archetypes_adaptation.png" alt="Four empirical-median national adaptation archetypes across 176 countries" loading="lazy"></div>
