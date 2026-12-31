@@ -95,7 +95,7 @@ image:
 <div class="ks-gallery">
 <div class="ks-fig-card">
 <div class="ks-fig-media"><img src="https://chokurei.github.io/eies-lab-site/publications/koppenshift-2026/ed_fig1_gpsnet_architecture.png" alt="Three-layer architecture of GPS-Net" loading="lazy"></div>
-<div class="ks-fig-body"><div class="ks-fig-kicker">Extended Data Fig. 1 · Architecture</div><h3 class="ks-fig-title">Three-Layer Physics-Guided Spherical–Orographic Framework</h3><p class="ks-fig-desc">Integrates 17-year Gaussian spectral separation, a 2,562-vertex three-hop geodesic icosahedral spherical GNN with ocean-to-land temperature attention, and a dual-dilated 3×3 conservation layer (ΣwΔ = 0, P ≥ 0) driving 30-arcsecond WorldClim 2.1 downscaling and native 0.25° urban-front coupling.</p></div>
+<div class="ks-fig-body"><div class="ks-fig-kicker">Extended Data Fig. 1 · Architecture</div><h3 class="ks-fig-title">Three-Layer Physics-Guided Spherical–Orographic Framework</h3><p class="ks-fig-desc">Integrates an 11-point Gaussian spectral separation kernel (17-year window), a 2,562-vertex three-hop geodesic icosahedral spherical GNN with ocean-to-land temperature attention, and a dual-dilated 3×3 conservation layer (ΣwΔ = 0, P ≥ 0) driving 30-arcsecond WorldClim 2.1 downscaling and native 0.25° urban-front coupling.</p></div>
 </div>
 </div>
 
@@ -128,7 +128,7 @@ image:
 </div>
 
 <div class="ks-portal-cta">
-<div class="ks-portal-copy"><h3 class="ks-portal-title">Explore the Living 3D Köppen Earth &amp; v4.1 Verification Capsule</h3><p class="ks-portal-desc">Inspect all 17 audited Supplementary Tables, verify SHA-256 checksums locally in under 5 seconds, and scrub annual climate trajectories from 1980 to 2100 in WebGL.</p></div>
+<div class="ks-portal-copy"><h3 class="ks-portal-title">Explore the Conceptual 3D Globe Demo &amp; v4.1 Verification Capsule</h3><p class="ks-portal-desc">Inspect all 17 audited Supplementary Tables, verify 140-file SHA-256 checksums locally in under 5 seconds, and explore the conceptual WebGL climate globe.</p></div>
 <div class="ks-cta-row">
 <a class="ks-btn ks-btn-primary" href="https://st.yongan.site/share-bj/koppenshift/globe.html" target="_blank" rel="noopener noreferrer">Open 3D Köppen Earth &rarr;</a>
 <a class="ks-btn ks-btn-ghost" href="https://st.yongan.site/share-bj/koppenshift/" target="_blank" rel="noopener noreferrer">Interactive Portal (v4.1) &#8599;</a>
